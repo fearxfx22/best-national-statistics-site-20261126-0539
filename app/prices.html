@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prices — NusaStat: Indonesia in Numbers</title>
+<meta name="description" content="Indonesia's prices: CPI inflation month by month in 2025, annual series, components and province extremes, from BPS.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="prices">
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html"><span class="brand-mark">N</span><span class="brand-name">NusaStat</span><span class="brand-tag">Indonesia in Numbers</span></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="main-nav">Menu ☰</button>
+    <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="economy.html">Economy</a>
+      <a href="population.html">Population</a>
+      <a href="labour.html">Labour</a>
+      <a href="prices.html">Prices</a>
+      <a href="poverty.html">Poverty</a>
+      <a href="methods.html">Sources &amp; Methods</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <div class="page-head">
+      <p class="crumb"><a href="index.html">Home</a> · Prices</p>
+      <h1>Prices</h1>
+      <p>Inflation ended 2025 at 2.92% — inside Bank Indonesia's 2.5% ± 1% corridor. Food prices, not the core, did most of the pushing.</p>
+    </div>
+
+    <div class="stat-row">
+      <div class="stat"><div class="s-label">Inflation, Dec 2025</div><div class="s-value">2.92%</div><div class="s-note">Year on year, CPI 2022 = 100</div><div class="s-source">BPS, Dec 2025</div></div>
+      <div class="stat"><div class="s-label">Core inflation</div><div class="s-value">2.38%</div><div class="s-note">Excludes volatile food and administered prices</div><div class="s-source">BPS, 2025</div></div>
+      <div class="stat"><div class="s-label">Volatile food</div><div class="s-value">6.21%</div><div class="s-note">The fastest-moving component in 2025</div><div class="s-source">BPS, 2025</div></div>
+    </div>
+
+    <section>
+      <div class="section-head"><h2>Inflation through 2025</h2><span class="src">Source: BPS CPI, 2022 = 100</span></div>
+      <div class="card">
+        <h3>Monthly inflation, year on year (May–Dec 2025)</h3>
+        <div class="chart-box" id="monthly-chart"></div>
+        <p class="src">Source: BPS Consumer Price Index, 2025. Inflation climbed from 1.60% in May to 2.92% in December; the September CPI level was 108.74.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-head"><h2>The longer view</h2><span class="src">Source: BPS CPI, December year on year</span></div>
+      <div class="card">
+        <h3>Annual inflation, 2022–2025</h3>
+        <div class="chart-box" id="yearly-chart"></div>
+        <p class="src">Source: BPS, 2022–2025. The 2022 spike (5.51%) followed the fuel-price adjustment; 2024 was the calmest year at 1.57%.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-head"><h2>What drove prices</h2><span class="src">Source: BPS, 2025</span></div>
+      <div class="card">
+        <div class="tabs" role="tablist" aria-label="Inflation breakdown">
+          <button type="button" role="tab" data-tab="components" aria-selected="true">By component</button>
+          <button type="button" role="tab" data-tab="provinces" aria-selected="false">By province</button>
+        </div>
+        <div id="tab-components" role="tabpanel">
+          <h3>Inflation components, 2025</h3>
+          <div class="chart-box" id="component-chart"></div>
+          <p class="src">Source: BPS, 2025. Administered prices rose 1.93% — the slowest component — while volatile food ran at 6.21%.</p>
+        </div>
+        <div id="tab-provinces" role="tabpanel" hidden>
+          <h3>Province extremes, 2025</h3>
+          <table>
+            <thead><tr><th></th><th>Province</th><th class="num">Inflation</th></tr></thead>
+            <tbody>
+              <tr><td>Highest</td><td><strong>North Sumatra</strong></td><td class="num"><strong>5.32%</strong></td></tr>
+              <tr><td>Lowest</td><td><strong>Papua</strong></td><td class="num"><strong>0.99%</strong></td></tr>
+            </tbody>
+          </table>
+          <p class="src">Source: BPS CPI by province, 2025. Prices are surveyed in 150 regencies and municipalities across all 38 provinces.</p>
+          <p style="margin-top:10px">Bank Indonesia's target corridor is <strong>2.5% ± 1%</strong> — inflation inside 1.5% to 3.5% counts as on target. Source: Bank Indonesia.</p>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>NusaStat — Indonesia in Numbers.</strong> All price figures from the BPS Consumer Price Index (2022 = 100); each figure names its source and year.</p>
+    <p>This site works fully offline: no external requests, no tracking, no cookies.</p>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NusaStat — Indonesia in Numbers</title>
+<meta name="description" content="Indonesia's key statistics in one place: population, GDP, jobs, prices and poverty — every figure with its source and year.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home">
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html"><span class="brand-mark">N</span><span class="brand-name">NusaStat</span><span class="brand-tag">Indonesia in Numbers</span></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="main-nav">Menu ☰</button>
+    <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="economy.html">Economy</a>
+      <a href="population.html">Population</a>
+      <a href="labour.html">Labour</a>
+      <a href="prices.html">Prices</a>
+      <a href="poverty.html">Poverty</a>
+      <a href="methods.html">Sources &amp; Methods</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <h1>Indonesia in Numbers<span class="accent">.</span></h1>
+    <p class="lede">The country's headline statistics — population, the economy, jobs, prices and poverty — gathered from official releases and shown with the source and year of every figure.</p>
+    <p class="updated">Updated <strong>26 November 2026</strong> · All figures from Statistics Indonesia (BPS) unless stated otherwise.</p>
+  </div>
+</section>
+
+<main>
+  <div class="wrap">
+    <div class="kpis" id="kpi-grid" aria-label="Key indicators"></div>
+
+    <section style="margin-top:36px">
+      <div class="section-head"><h2>Find an indicator</h2></div>
+      <p class="section-sub">Type a word — inflation, poverty, wage, exports, a province — and jump straight to the figure.</p>
+      <div class="finder">
+        <label for="finder-input" style="position:absolute;left:-9999px">Search indicators</label>
+        <input id="finder-input" type="search" placeholder="Search indicators…" autocomplete="off">
+        <ul class="finder-results" id="finder-results"></ul>
+        <p class="finder-hint" id="finder-hint">Try “inflation”, “poverty”, “wage”, “exports” or a province name.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-head"><h2>Growth, year by year</h2><span class="src">Source: BPS, 2020–2025</span></div>
+      <div class="card">
+        <h3>Real GDP growth</h3>
+        <p class="section-sub">Annual growth of gross domestic product at constant prices. The 2020 dip is the pandemic recession; growth has held above 5% since 2022.</p>
+        <div class="chart-box" id="growth-chart"></div>
+        <p class="src">Source: BPS national accounts, 2020–2025. 2025 growth 5.11%, GDP Rp23,821.1 trillion.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-head"><h2>Latest releases</h2><span class="src">Source: BPS</span></div>
+      <div class="card">
+        <ul class="release-list" id="release-list"></ul>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-head"><h2>Province spotlight</h2><span class="src">Source: BPS, mid-2025</span></div>
+      <div class="card">
+        <h3>Five most populous provinces</h3>
+        <p class="section-sub">Java holds more than half the nation: West, East and Central Java alone are 131 million people.</p>
+        <table>
+          <thead><tr><th>#</th><th>Province</th><th>Island group</th><th class="num">Population</th></tr></thead>
+          <tbody id="spotlight-body"></tbody>
+        </table>
+        <p class="src">Source: BPS population estimates, mid-2025. <a href="population.html">See all provinces →</a></p>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-head"><h2>Explore by topic</h2></div>
+      <div class="link-cards">
+        <a class="link-card" href="economy.html"><h3>Economy</h3><p>GDP, sectors, spending and trade — with a 2024 / 2025 year switch.</p><span class="go">Open the economy →</span></a>
+        <a class="link-card" href="population.html"><h3>Population</h3><p>284.4 million people across 38 provinces, with an island filter.</p><span class="go">Open population →</span></a>
+        <a class="link-card" href="labour.html"><h3>Labour</h3><p>Unemployment, informal work and wages from the labour force survey.</p><span class="go">Open labour →</span></a>
+        <a class="link-card" href="prices.html"><h3>Prices</h3><p>Monthly inflation through 2025, components and province extremes.</p><span class="go">Open prices →</span></a>
+        <a class="link-card" href="poverty.html"><h3>Poverty</h3><p>The poverty rate, the poverty line and inequality, 2024–2026.</p><span class="go">Open poverty →</span></a>
+        <a class="link-card" href="methods.html"><h3>Sources &amp; Methods</h3><p>Where each number comes from and how it is measured.</p><span class="go">Open methods →</span></a>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>NusaStat — Indonesia in Numbers.</strong> An independent presentation of official statistics. Figures are from Statistics Indonesia (BPS), Bank Indonesia, the World Bank and the civil registry (Dukcapil); each figure on this site names its source and year.</p>
+    <p>This site works fully offline: no external requests, no tracking, no cookies. Data current to 26 November 2026.</p>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

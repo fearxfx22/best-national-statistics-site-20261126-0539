@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Economy — NusaStat: Indonesia in Numbers</title>
+<meta name="description" content="Indonesia's economy: GDP, growth, sectors, spending and trade, 2024 and 2025, from BPS.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="economy">
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html"><span class="brand-mark">N</span><span class="brand-name">NusaStat</span><span class="brand-tag">Indonesia in Numbers</span></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="main-nav">Menu ☰</button>
+    <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="economy.html">Economy</a>
+      <a href="population.html">Population</a>
+      <a href="labour.html">Labour</a>
+      <a href="prices.html">Prices</a>
+      <a href="poverty.html">Poverty</a>
+      <a href="methods.html">Sources &amp; Methods</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <div class="page-head">
+      <p class="crumb"><a href="index.html">Home</a> · Economy</p>
+      <h1>The economy</h1>
+      <p>Indonesia is the world's 16th-largest economy by nominal GDP and the 8th largest by purchasing power. Use the year switch to compare 2024 with 2025.</p>
+    </div>
+
+    <div class="controls" role="group" aria-label="Choose year">
+      <span style="font-weight:700;color:var(--teal-900)">Year:</span>
+      <span class="seg">
+        <button type="button" data-year="2024" aria-pressed="false">2024</button>
+        <button type="button" data-year="2025" aria-pressed="true">2025</button>
+      </span>
+      <span class="src" id="year-note" style="font-size:13px;color:var(--muted)">Showing 2025 figures. Source: BPS, 2025.</span>
+    </div>
+
+    <div class="stat-row">
+      <div class="stat"><div class="s-label">GDP, current prices</div><div class="s-value" id="stat-gdp">Rp23,821.1 trillion</div><div class="s-source">BPS, 2025</div></div>
+      <div class="stat"><div class="s-label">Real GDP growth</div><div class="s-value" id="stat-growth">5.11%</div><div class="s-source">BPS, 2025</div></div>
+      <div class="stat"><div class="s-label">GDP per capita</div><div class="s-value" id="stat-percapita">Rp83.7 million (US$5,083)</div><div class="s-source">BPS, 2025</div></div>
+    </div>
+
+    <section>
+      <div class="section-head"><h2>Growth, 2020–2025</h2><span class="src">Source: BPS national accounts</span></div>
+      <div class="card">
+        <h3>Real GDP growth by year</h3>
+        <div class="chart-box" id="growth-chart-eco"></div>
+        <p class="src">Source: BPS, 2020–2025. Growth is measured at constant prices; 2020 shows the pandemic contraction of 2.07%.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-head"><h2>What makes up GDP</h2><span class="src">Source: BPS, selected year above</span></div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>GDP by sector</h3>
+          <p class="section-sub">Manufacturing is the largest sector at about one fifth of GDP; agriculture still holds about 13%.</p>
+          <div class="split">
+            <div class="chart-box" id="sector-chart"></div>
+            <ul class="legend" id="sector-legend"></ul>
+          </div>
+          <p class="src">Source: BPS, selected year. Sector values for 2025: manufacturing Rp4,541.5T, trade Rp3,136.6T, agriculture Rp3,120.5T.</p>
+        </div>
+        <div class="card">
+          <h3>GDP by expenditure</h3>
+          <p class="section-sub">Household spending drives more than half the economy; investment is the second engine.</p>
+          <div class="chart-box" id="expenditure-chart"></div>
+          <p class="src">Source: BPS, selected year. 2025: household consumption Rp12,834.8T (53.9%), fixed investment Rp6,852.6T (28.8%).</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-head"><h2>Trade</h2><span class="src">Source: BPS via UOB Macro Note, 3 Feb 2026</span></div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Trade in 2025</h3>
+          <table>
+            <tbody>
+              <tr><td>Exports</td><td class="num"><strong>US$282.91 billion</strong> (+6.15%)</td></tr>
+              <tr><td>Imports</td><td class="num"><strong>US$241.86 billion</strong> (+2.83%)</td></tr>
+              <tr><td>Trade surplus</td><td class="num"><strong>US$41.05 billion</strong></td></tr>
+              <tr><td>Non-oil &amp; gas exports</td><td class="num"><strong>US$269.84 billion</strong> (+7.66%)</td></tr>
+            </tbody>
+          </table>
+          <p class="src">December 2025 marked the 68th consecutive monthly surplus (US$2.5 billion). Source: BPS via UOB, 2026.</p>
+        </div>
+        <div class="card">
+          <h3>Top export destinations, Jan–Oct 2025</h3>
+          <table>
+            <thead><tr><th>Country</th><th class="num">Value</th><th class="num">Share</th></tr></thead>
+            <tbody id="dest-body"></tbody>
+          </table>
+          <p class="src">Source: BPS, Jan–Oct 2025. The 2025 surplus with the United States was US$18.11 billion.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-head"><h2>In purchasing-power terms</h2><span class="src">Source: World Bank WDI, 2024</span></div>
+      <div class="card">
+        <p style="margin:0">Adjusted for what money buys at home, Indonesia's economy was <strong>US$4.67 trillion</strong> in 2024, or <strong>US$16,515 per person</strong> — the world's 8th largest on this measure. Source: World Bank World Development Indicators, 2024.</p>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>NusaStat — Indonesia in Numbers.</strong> Figures from Statistics Indonesia (BPS), the World Bank and UOB research; each figure names its source and year.</p>
+    <p>This site works fully offline: no external requests, no tracking, no cookies.</p>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="site.js"></script>
+</body>
+</html>
