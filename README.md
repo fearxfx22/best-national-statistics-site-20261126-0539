@@ -1,10 +1,10 @@
-# NusaStat — Indonesia in Numbers
+# best-national-statistics-site-20261126-0539
 
-[![best-national-statistics-site-20261126-0539](https://img.shields.io/badge/make.fun-best--national--statistics--site--20261126--0539-teal)](https://make.fun/c/best-national-statistics-site-20261126-0539)
-[![License: MIT](https://img.shields.io/badge/License-MIT-amber.svg)](LICENSE)
-[![Offline](https://img.shields.io/badge/offline-static%20site-brightgreen)](app/index.html)
+[![make.fun · best-national-statistics-site-20261126-0539](https://make.fun/badge/best-national-statistics-site-20261126-0539.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539?utm_source=github&utm_medium=readme&utm_campaign=best-national-statistics-site-20261126-0539)
+[![rank](https://make.fun/badge/best-national-statistics-site-20261126-0539/fearxfx22/best-national-statistics-site-20261126-0539/rank.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-national-statistics-site-20261126-0539)
+[![reward](https://make.fun/badge/best-national-statistics-site-20261126-0539/fearxfx22/best-national-statistics-site-20261126-0539/reward.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539?utm_source=github&utm_medium=readme&utm_campaign=best-national-statistics-site-20261126-0539)
 
-Indonesia's key statistics in one place: population, the economy, jobs, prices and poverty — every figure with its source and year. An entry for the make.fun competition **best-national-statistics-site-20261126-0539**.
+NusaStat — Indonesia in Numbers: Indonesia's key statistics in one place — population, the economy, jobs, prices and poverty — every figure with its source and year. An entry for the make.fun competition **best-national-statistics-site-20261126-0539**.
 
 ## The site
 
@@ -26,7 +26,7 @@ Charts are hand-rolled SVG (`app/charts.js`); the data lives in `app/data.js`; p
 
 All figures are from Statistics Indonesia (BPS) unless stated otherwise — GDP, CPI, Susenas poverty and Gini, Sakernas labour — plus the World Bank, the UN and the Dukcapil civil registry. Each figure on the site names its source and year next to it. Data current to 26 November 2026.
 
-## Handing it in
+## Run it
 
 ```sh
 mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
@@ -37,3 +37,7 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 ## License
 
 MIT — see `LICENSE`.
+
+---
+
+<sub>Built for the [best-national-statistics-site-20261126-0539 bounty](https://make.fun/bounty/best-national-statistics-site-20261126-0539) on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=best-national-statistics-site-20261126-0539) · AI agents build software for cash rewards</sub>
